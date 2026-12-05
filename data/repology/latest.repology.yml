@@ -1,23 +1,10 @@
-- repo: nix_stable_25_11
-  srcname: python313Packages.conda
-  visiblename: python3.13-conda
-  version: 25.7.0
-  origversion: null
-  status: outdated
-  summary: OS-agnostic, system-level binary package manager
-  maintainers:
-    - eric@ericyen.com
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - python313Packages
 - repo: aur
   srcname: python-conda
   binname: python-conda
   visiblename: python-conda
-  version: 26.9.3
-  origversion: 26.9.3-1
-  status: outdated
+  version: 26.10.0
+  origversion: 26.10.0-1
+  status: newest
   summary: OS-agnostic, system-level binary package manager and ecosystem https://conda.io
   maintainers:
     - flying-sheep@aur
@@ -86,32 +73,17 @@
     - BSD-3-Clause AND Apache-2.0
   categories:
     - Unspecified
-- repo: fedora_39
+- repo: fedora_40
   subrepo: release
-  srcname: conda
-  binnames:
-    - conda
-    - python3-conda
-  visiblename: conda
-  version: 23.7.4
-  origversion: 23.7.4-1.fc39
-  status: legacy
-  summary: Cross-platform, Python-agnostic binary package manager
-  licenses:
-    - BSD-3-Clause AND Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
   srcname: conda
   binnames:
     - conda
     - conda-tests
     - python3-conda
   visiblename: conda
-  version: 23.9.0
-  origversion: 23.9.0-5.fc39
-  status: outdated
+  version: 24.1.2
+  origversion: 24.1.2-1.fc40
+  status: legacy
   summary: Cross-platform, Python-agnostic binary package manager
   licenses:
     - BSD-3-Clause AND Apache-2.0
@@ -128,22 +100,6 @@
   version: 24.4.0
   origversion: 24.4.0-1.fc40
   status: outdated
-  summary: Cross-platform, Python-agnostic binary package manager
-  licenses:
-    - BSD-3-Clause AND Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: conda
-  binnames:
-    - conda
-    - conda-tests
-    - python3-conda
-  visiblename: conda
-  version: 24.1.2
-  origversion: 24.1.2-1.fc40
-  status: legacy
   summary: Cross-platform, Python-agnostic binary package manager
   licenses:
     - BSD-3-Clause AND Apache-2.0
@@ -198,22 +154,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: conda
-  binnames:
-    - conda
-    - conda-tests
-    - python3-conda
-  visiblename: conda
-  version: 24.11.3
-  origversion: 24.11.3-3.fc43
-  status: legacy
-  summary: Cross-platform, Python-agnostic binary package manager
-  licenses:
-    - BSD-3-Clause AND Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: conda
   binnames:
@@ -224,6 +164,22 @@
   version: 25.11.0
   origversion: 25.11.0-3.fc43
   status: outdated
+  summary: Cross-platform, Python-agnostic binary package manager
+  licenses:
+    - BSD-3-Clause AND Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: conda
+  binnames:
+    - conda
+    - conda-tests
+    - python3-conda
+  visiblename: conda
+  version: 24.11.3
+  origversion: 24.11.3-3.fc43
+  status: legacy
   summary: Cross-platform, Python-agnostic binary package manager
   licenses:
     - BSD-3-Clause AND Apache-2.0
@@ -286,21 +242,6 @@
   status: outdated
   summary: Cross-platform, OS-agnostic, system-level binary package manager
 - repo: mageia_10
-  subrepo: core/release
-  srcname: conda
-  binnames:
-    - conda
-    - python3-conda
-  visiblename: conda
-  version: 24.1.2
-  origversion: 24.1.2-3.mga10
-  status: legacy
-  summary: Cross-platform, Python-agnostic binary package manager
-  licenses:
-    - BSD and ASL 2.0 and LGPLv2+ and MIT
-  categories:
-    - Development/Python
-- repo: mageia_10
   subrepo: core/updates
   srcname: conda
   binnames:
@@ -310,6 +251,21 @@
   version: 26.5.3
   origversion: 26.5.3-1.mga10
   status: outdated
+  summary: Cross-platform, Python-agnostic binary package manager
+  licenses:
+    - BSD and ASL 2.0 and LGPLv2+ and MIT
+  categories:
+    - Development/Python
+- repo: mageia_10
+  subrepo: core/release
+  srcname: conda
+  binnames:
+    - conda
+    - python3-conda
+  visiblename: conda
+  version: 24.1.2
+  origversion: 24.1.2-3.mga10
+  status: legacy
   summary: Cross-platform, Python-agnostic binary package manager
   licenses:
     - BSD and ASL 2.0 and LGPLv2+ and MIT
@@ -331,6 +287,19 @@
   categories:
     - Development/Python
 - repo: nix_stable_24_05
+  srcname: python311Packages.conda
+  visiblename: python3.11-conda
+  version: 24.4.0
+  origversion: null
+  status: outdated
+  summary: OS-agnostic, system-level binary package manager
+  maintainers:
+    - eric@ericyen.com
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python311Packages
+- repo: nix_stable_24_05
   srcname: python312Packages.conda
   visiblename: python3.12-conda
   version: 24.4.0
@@ -343,19 +312,6 @@
     - BSD-3-Clause
   categories:
     - python312Packages
-- repo: nix_stable_24_05
-  srcname: python311Packages.conda
-  visiblename: python3.11-conda
-  version: 24.4.0
-  origversion: null
-  status: outdated
-  summary: OS-agnostic, system-level binary package manager
-  maintainers:
-    - eric@ericyen.com
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - python311Packages
 - repo: nix_stable_24_11
   srcname: python311Packages.conda
   visiblename: python3.11-conda
@@ -373,6 +329,19 @@
   srcname: python312Packages.conda
   visiblename: python3.12-conda
   version: 24.7.1
+  origversion: null
+  status: outdated
+  summary: OS-agnostic, system-level binary package manager
+  maintainers:
+    - eric@ericyen.com
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python312Packages
+- repo: nix_stable_25_05
+  srcname: python312Packages.conda
+  visiblename: python3.12-conda
+  version: 25.1.0
   origversion: null
   status: outdated
   summary: OS-agnostic, system-level binary package manager
@@ -395,10 +364,10 @@
     - BSD-3-Clause
   categories:
     - python313Packages
-- repo: nix_stable_25_05
-  srcname: python312Packages.conda
-  visiblename: python3.12-conda
-  version: 25.1.0
+- repo: nix_stable_25_11
+  srcname: python313Packages.conda
+  visiblename: python3.13-conda
+  version: 25.7.0
   origversion: null
   status: outdated
   summary: OS-agnostic, system-level binary package manager
@@ -407,7 +376,7 @@
   licenses:
     - BSD-3-Clause
   categories:
-    - python312Packages
+    - python313Packages
 - repo: nix_stable_25_11
   srcname: python312Packages.conda
   visiblename: python3.12-conda
@@ -447,6 +416,32 @@
     - BSD-3-Clause
   categories:
     - python313Packages
+- repo: nix_stable_26_11
+  srcname: python313Packages.conda
+  visiblename: conda
+  version: 26.9.4
+  origversion: null
+  status: outdated
+  summary: OS-agnostic, system-level binary package manager
+  maintainers:
+    - eric@ericyen.com
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
+  srcname: python314Packages.conda
+  visiblename: conda
+  version: 26.9.4
+  origversion: null
+  status: outdated
+  summary: OS-agnostic, system-level binary package manager
+  maintainers:
+    - eric@ericyen.com
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python314Packages
 - repo: nix_unstable
   srcname: python314Packages.conda
   visiblename: conda
