@@ -74,22 +74,6 @@
   categories:
     - Unspecified
 - repo: fedora_40
-  subrepo: release
-  srcname: conda
-  binnames:
-    - conda
-    - conda-tests
-    - python3-conda
-  visiblename: conda
-  version: 24.1.2
-  origversion: 24.1.2-1.fc40
-  status: legacy
-  summary: Cross-platform, Python-agnostic binary package manager
-  licenses:
-    - BSD-3-Clause AND Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: conda
   binnames:
@@ -100,6 +84,22 @@
   version: 24.4.0
   origversion: 24.4.0-1.fc40
   status: outdated
+  summary: Cross-platform, Python-agnostic binary package manager
+  licenses:
+    - BSD-3-Clause AND Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: conda
+  binnames:
+    - conda
+    - conda-tests
+    - python3-conda
+  visiblename: conda
+  version: 24.1.2
+  origversion: 24.1.2-1.fc40
+  status: legacy
   summary: Cross-platform, Python-agnostic binary package manager
   licenses:
     - BSD-3-Clause AND Apache-2.0
@@ -287,8 +287,8 @@
   categories:
     - Development/Python
 - repo: nix_stable_24_05
-  srcname: python311Packages.conda
-  visiblename: python3.11-conda
+  srcname: python312Packages.conda
+  visiblename: python3.12-conda
   version: 24.4.0
   origversion: null
   status: outdated
@@ -298,24 +298,11 @@
   licenses:
     - BSD-3-Clause
   categories:
-    - python311Packages
+    - python312Packages
 - repo: nix_stable_24_05
-  srcname: python312Packages.conda
-  visiblename: python3.12-conda
-  version: 24.4.0
-  origversion: null
-  status: outdated
-  summary: OS-agnostic, system-level binary package manager
-  maintainers:
-    - eric@ericyen.com
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - python312Packages
-- repo: nix_stable_24_11
   srcname: python311Packages.conda
   visiblename: python3.11-conda
-  version: 24.7.1
+  version: 24.4.0
   origversion: null
   status: outdated
   summary: OS-agnostic, system-level binary package manager
@@ -338,6 +325,19 @@
     - BSD-3-Clause
   categories:
     - python312Packages
+- repo: nix_stable_24_11
+  srcname: python311Packages.conda
+  visiblename: python3.11-conda
+  version: 24.7.1
+  origversion: null
+  status: outdated
+  summary: OS-agnostic, system-level binary package manager
+  maintainers:
+    - eric@ericyen.com
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python311Packages
 - repo: nix_stable_25_05
   srcname: python312Packages.conda
   visiblename: python3.12-conda
@@ -391,7 +391,7 @@
   categories:
     - python312Packages
 - repo: nix_stable_26_05
-  srcname: python314Packages.conda
+  srcname: python313Packages.conda
   visiblename: conda
   version: 26.5.0
   origversion: null
@@ -402,9 +402,9 @@
   licenses:
     - BSD-3-Clause
   categories:
-    - python314Packages
+    - python313Packages
 - repo: nix_stable_26_05
-  srcname: python313Packages.conda
+  srcname: python314Packages.conda
   visiblename: conda
   version: 26.5.0
   origversion: null
@@ -415,20 +415,7 @@
   licenses:
     - BSD-3-Clause
   categories:
-    - python313Packages
-- repo: nix_stable_26_11
-  srcname: python313Packages.conda
-  visiblename: conda
-  version: 26.9.4
-  origversion: null
-  status: outdated
-  summary: OS-agnostic, system-level binary package manager
-  maintainers:
-    - eric@ericyen.com
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - python313Packages
+    - python314Packages
 - repo: nix_stable_26_11
   srcname: python314Packages.conda
   visiblename: conda
@@ -442,8 +429,8 @@
     - BSD-3-Clause
   categories:
     - python314Packages
-- repo: nix_unstable
-  srcname: python314Packages.conda
+- repo: nix_stable_26_11
+  srcname: python313Packages.conda
   visiblename: conda
   version: 26.9.4
   origversion: null
@@ -454,7 +441,7 @@
   licenses:
     - BSD-3-Clause
   categories:
-    - python314Packages
+    - python313Packages
 - repo: nix_unstable
   srcname: python313Packages.conda
   visiblename: conda
@@ -468,6 +455,19 @@
     - BSD-3-Clause
   categories:
     - python313Packages
+- repo: nix_unstable
+  srcname: python314Packages.conda
+  visiblename: conda
+  version: 26.9.4
+  origversion: null
+  status: outdated
+  summary: OS-agnostic, system-level binary package manager
+  maintainers:
+    - eric@ericyen.com
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python314Packages
 - repo: pypi
   srcname: conda
   binname: conda
