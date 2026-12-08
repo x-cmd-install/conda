@@ -14,13 +14,13 @@ x install conda
 
 ## Code insight
 
-Total: **2,684,052** lines of code across **871** files in the top 5 languages.
+Total: **2,685,488** lines of code across **872** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 2,551,574 | 0 | 0 | 195 |
-| Python | 116,930 | 7,288 | 20,892 | 469 |
-| ReStructuredText | 12,744 | 0 | 5,436 | 128 |
+| Json | 2,551,566 | 0 | 0 | 195 |
+| Python | 118,353 | 7,325 | 21,104 | 470 |
+| ReStructuredText | 12,765 | 0 | 5,443 | 128 |
 | Yaml | 646 | 55 | 90 | 62 |
 | Batch | 447 | 108 | 72 | 17 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.10.0` (2026-11-06)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 7,560 · **Forks**: 2,266 · **Open issues**: 10,908 · **Contributors**: 483
+- **Stars**: 7,560 · **Forks**: 2,266 · **Open issues**: 10,909 · **Contributors**: 484
 
 ## Totals (cumulative)
 
-- **Releases**: 204 · **Merged PRs**: 4747 · **Open PRs**: 113 · **Closed issues**: 10395 · **Open issues**: 513 · **Commits**: 18300
+- **Releases**: 204 · **Merged PRs**: 4754 · **Open PRs**: 110 · **Closed issues**: 10397 · **Open issues**: 512 · **Commits**: 18306
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 39 | 15 | 17 | 20 | 48 |
-| last60d | 2026-10-08 | 4 | 105 | 26 | 63 | 33 | 143 |
-| 90d | 2026-09-08 | 7 | 195 | 34 | 118 | 45 | 273 |
-| last180d | 2026-06-10 | 11 | 391 | 54 | 267 | 88 | 570 |
-| 360d | 2025-12-12 | 20 | 711 | 82 | 479 | 162 | 1057 |
-| last720d | 2024-12-17 | 32 | 1164 | 96 | 910 | 209 | 1192 |
+| 30d | 2026-11-08 | 0 | 42 | 15 | 15 | 21 | 57 |
+| last60d | 2026-10-09 | 3 | 109 | 25 | 62 | 34 | 152 |
+| 90d | 2026-09-09 | 7 | 194 | 33 | 117 | 46 | 282 |
+| last180d | 2026-06-11 | 11 | 396 | 51 | 268 | 87 | 579 |
+| 360d | 2025-12-13 | 19 | 718 | 79 | 481 | 161 | 1066 |
+| last720d | 2024-12-18 | 32 | 1171 | 93 | 911 | 208 | 1196 |
 
 ## Release assets
 
@@ -71,15 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [conda-26.10.0.tar.gz](https://github.com/conda/conda/releases/download/26.10.0/conda-26.10.0.tar.gz) | 24.8 MiB | `native/unknown` |
 | [conda-26.10.0.tar.gz.sha256sum](https://github.com/conda/conda/releases/download/26.10.0/conda-26.10.0.tar.gz.sha256sum) | 65 B | `other` |
-
-## Distribution status
-
-Reported by **36** distros on [repology.org](https://repology.org/project/conda). **2** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Fedora rawhide | `26.9.4` | ⚠️ outdated |
-| Nix unstable | `26.9.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -90,4 +81,4 @@ Install metadata for conda lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:21:08Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:07:58Z._
