@@ -14,12 +14,12 @@ x install conda
 
 ## Code insight
 
-Total: **2,685,515** lines of code across **872** files in the top 5 languages.
+Total: **2,685,517** lines of code across **872** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 2,551,566 | 0 | 0 | 195 |
-| Python | 118,380 | 7,326 | 21,107 | 470 |
+| Python | 118,382 | 7,326 | 21,108 | 470 |
 | ReStructuredText | 12,765 | 0 | 5,443 | 128 |
 | Yaml | 646 | 55 | 90 | 62 |
 | Batch | 447 | 108 | 72 | 17 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,562 · **Forks**: 2,269 · **Open issues**: 10,913 · **Contributors**: 484
+- **Stars**: 7,562 · **Forks**: 2,269 · **Open issues**: 10,914 · **Contributors**: 484
 
 ## Totals (cumulative)
 
-- **Releases**: 204 · **Merged PRs**: 4755 · **Open PRs**: 116 · **Closed issues**: 10399 · **Open issues**: 514 · **Commits**: 18307
+- **Releases**: 204 · **Merged PRs**: 4756 · **Open PRs**: 115 · **Closed issues**: 10399 · **Open issues**: 515 · **Commits**: 18308
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 36 | 22 | 14 | 24 | 59 |
-| last60d | 2026-10-11 | 3 | 107 | 32 | 61 | 36 | 154 |
-| 90d | 2026-09-11 | 7 | 192 | 40 | 118 | 48 | 284 |
-| last180d | 2026-06-13 | 11 | 394 | 58 | 268 | 89 | 581 |
-| 360d | 2025-12-15 | 19 | 715 | 85 | 482 | 162 | 1068 |
-| last720d | 2024-12-20 | 31 | 1170 | 100 | 910 | 210 | 1194 |
+| 30d | 2026-11-11 | 0 | 35 | 21 | 13 | 25 | 61 |
+| last60d | 2026-10-12 | 3 | 105 | 31 | 59 | 35 | 156 |
+| 90d | 2026-09-12 | 7 | 192 | 39 | 118 | 49 | 286 |
+| last180d | 2026-06-14 | 11 | 394 | 57 | 267 | 90 | 583 |
+| 360d | 2025-12-16 | 19 | 713 | 84 | 480 | 161 | 1070 |
+| last720d | 2024-12-21 | 31 | 1171 | 99 | 910 | 211 | 1195 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for conda lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:39:09Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:08:55Z._
