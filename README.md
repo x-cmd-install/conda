@@ -42,35 +42,35 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `26.10.0` (2026-11-06)
+- **Latest**: `26.11.0` (2026-12-11)
 - **Last commit**: 2026-12-10
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 7,562 · **Forks**: 2,269 · **Open issues**: 10,914 · **Contributors**: 484
+- **Stars**: 7,562 · **Forks**: 2,269 · **Open issues**: 10,915 · **Contributors**: 484
 
 ## Totals (cumulative)
 
-- **Releases**: 204 · **Merged PRs**: 4756 · **Open PRs**: 115 · **Closed issues**: 10399 · **Open issues**: 515 · **Commits**: 18308
+- **Releases**: 205 · **Merged PRs**: 4756 · **Open PRs**: 116 · **Closed issues**: 10399 · **Open issues**: 516 · **Commits**: 18308
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 35 | 21 | 13 | 25 | 61 |
-| last60d | 2026-10-12 | 3 | 105 | 31 | 59 | 35 | 156 |
-| 90d | 2026-09-12 | 7 | 192 | 39 | 118 | 49 | 286 |
-| last180d | 2026-06-14 | 11 | 394 | 57 | 267 | 90 | 583 |
-| 360d | 2025-12-16 | 19 | 713 | 84 | 480 | 161 | 1070 |
-| last720d | 2024-12-21 | 31 | 1171 | 99 | 910 | 211 | 1195 |
+| 30d | 2026-11-12 | 1 | 35 | 22 | 13 | 26 | 61 |
+| last60d | 2026-10-13 | 4 | 101 | 32 | 58 | 36 | 156 |
+| 90d | 2026-09-13 | 8 | 190 | 40 | 118 | 50 | 286 |
+| last180d | 2026-06-15 | 12 | 393 | 58 | 262 | 91 | 583 |
+| 360d | 2025-12-17 | 20 | 709 | 85 | 479 | 162 | 1070 |
+| last720d | 2024-12-22 | 32 | 1171 | 100 | 910 | 212 | 1195 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [conda-26.10.0.tar.gz](https://github.com/conda/conda/releases/download/26.10.0/conda-26.10.0.tar.gz) | 24.8 MiB | `native/unknown` |
-| [conda-26.10.0.tar.gz.sha256sum](https://github.com/conda/conda/releases/download/26.10.0/conda-26.10.0.tar.gz.sha256sum) | 65 B | `other` |
+| [conda-26.11.0.tar.gz](https://github.com/conda/conda/releases/download/26.11.0/conda-26.11.0.tar.gz) | 25.0 MiB | `native/unknown` |
+| [conda-26.11.0.tar.gz.sha256sum](https://github.com/conda/conda/releases/download/26.11.0/conda-26.11.0.tar.gz.sha256sum) | 65 B | `other` |
 
 ## Improve this data
 
@@ -81,4 +81,4 @@ Install metadata for conda lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:08:55Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:29:21Z._

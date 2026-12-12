@@ -42,35 +42,35 @@ x install conda
 
 ## 发布
 
-- **最新版本**: `26.10.0` (2026-11-06)
+- **最新版本**: `26.11.0` (2026-12-11)
 - **最近提交**: 2026-12-10
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 7,562 · **Fork**: 2,269 · **开放 issue**: 10,914 · **贡献者**: 484
+- **Star**: 7,562 · **Fork**: 2,269 · **开放 issue**: 10,915 · **贡献者**: 484
 
 ## 累计统计
 
-- **发布数**: 204 · **已合并 PR**: 4756 · **开放 PR**: 115 · **已关闭 issue**: 10399 · **开放 issue**: 515 · **提交数**: 18308
+- **发布数**: 205 · **已合并 PR**: 4756 · **开放 PR**: 116 · **已关闭 issue**: 10399 · **开放 issue**: 516 · **提交数**: 18308
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 35 | 21 | 13 | 25 | 61 |
-| last60d | 2026-10-12 | 3 | 105 | 31 | 59 | 35 | 156 |
-| 90d | 2026-09-12 | 7 | 192 | 39 | 118 | 49 | 286 |
-| last180d | 2026-06-14 | 11 | 394 | 57 | 267 | 90 | 583 |
-| 360d | 2025-12-16 | 19 | 713 | 84 | 480 | 161 | 1070 |
-| last720d | 2024-12-21 | 31 | 1171 | 99 | 910 | 211 | 1195 |
+| 30d | 2026-11-12 | 1 | 35 | 22 | 13 | 26 | 61 |
+| last60d | 2026-10-13 | 4 | 101 | 32 | 58 | 36 | 156 |
+| 90d | 2026-09-13 | 8 | 190 | 40 | 118 | 50 | 286 |
+| last180d | 2026-06-15 | 12 | 393 | 58 | 262 | 91 | 583 |
+| 360d | 2025-12-17 | 20 | 709 | 85 | 479 | 162 | 1070 |
+| last720d | 2024-12-22 | 32 | 1171 | 100 | 910 | 212 | 1195 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [conda-26.10.0.tar.gz](https://github.com/conda/conda/releases/download/26.10.0/conda-26.10.0.tar.gz) | 24.8 MiB | `native/unknown` |
-| [conda-26.10.0.tar.gz.sha256sum](https://github.com/conda/conda/releases/download/26.10.0/conda-26.10.0.tar.gz.sha256sum) | 65 B | `other` |
+| [conda-26.11.0.tar.gz](https://github.com/conda/conda/releases/download/26.11.0/conda-26.11.0.tar.gz) | 25.0 MiB | `native/unknown` |
+| [conda-26.11.0.tar.gz.sha256sum](https://github.com/conda/conda/releases/download/26.11.0/conda-26.11.0.tar.gz.sha256sum) | 65 B | `other` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ conda 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:08:56Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:29:22Z._
