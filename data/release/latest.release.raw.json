@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 26175034,
       "digest": "sha256:fcca0a764151694d3c79a51fda674b87decb654152b6e0a1b42bde447a245cb6",
-      "download_count": 369,
+      "download_count": 430,
       "created_at": "2026-12-11T18:42:25Z",
       "updated_at": "2026-12-11T18:42:26Z",
       "browser_download_url": "https://github.com/conda/conda/releases/download/26.11.0/conda-26.11.0.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:f6b0daa652066b51bc263b6936cc9941273025becf72bc630908eb493328aa4d",
-      "download_count": 36,
+      "download_count": 39,
       "created_at": "2026-12-11T18:42:25Z",
       "updated_at": "2026-12-11T18:42:25Z",
       "browser_download_url": "https://github.com/conda/conda/releases/download/26.11.0/conda-26.11.0.tar.gz.sha256sum"
