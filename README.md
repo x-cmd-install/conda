@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.11.0` (2026-12-11)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 7,566 · **Forks**: 2,270 · **Open issues**: 10,923 · **Contributors**: 485
+- **Stars**: 7,566 · **Forks**: 2,272 · **Open issues**: 10,923 · **Contributors**: 485
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 4768 · **Open PRs**: 118 · **Closed issues**: 10403 · **Open issues**: 520 · **Commits**: 18325
+- **Releases**: 205 · **Merged PRs**: 4769 · **Open PRs**: 120 · **Closed issues**: 10403 · **Open issues**: 520 · **Commits**: 18326
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 37 | 24 | 8 | 26 | 73 |
-| last60d | 2026-10-20 | 3 | 102 | 32 | 50 | 39 | 160 |
-| 90d | 2026-09-20 | 8 | 181 | 36 | 101 | 48 | 278 |
-| last180d | 2026-06-22 | 11 | 392 | 60 | 254 | 94 | 594 |
-| 360d | 2025-12-24 | 20 | 715 | 88 | 479 | 165 | 1075 |
-| last720d | 2024-12-29 | 32 | 1182 | 102 | 912 | 216 | 1212 |
+| 30d | 2026-11-20 | 1 | 38 | 26 | 7 | 25 | 63 |
+| last60d | 2026-10-21 | 3 | 100 | 33 | 47 | 38 | 143 |
+| 90d | 2026-09-21 | 8 | 179 | 38 | 101 | 47 | 245 |
+| last180d | 2026-06-23 | 11 | 391 | 62 | 253 | 93 | 566 |
+| 360d | 2025-12-25 | 20 | 716 | 90 | 479 | 165 | 1069 |
+| last720d | 2024-12-30 | 32 | 1183 | 104 | 911 | 216 | 1213 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for conda lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:42:23Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:39:27Z._
