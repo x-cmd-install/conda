@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,566 · **Forks**: 2,276 · **Open issues**: 10,929 · **Contributors**: 486
+- **Stars**: 7,567 · **Forks**: 2,277 · **Open issues**: 10,929 · **Contributors**: 486
 
 ## Totals (cumulative)
 
-- **Releases**: 206 · **Merged PRs**: 4796 · **Open PRs**: 113 · **Closed issues**: 10424 · **Open issues**: 505 · **Commits**: 18355
+- **Releases**: 206 · **Merged PRs**: 4796 · **Open PRs**: 115 · **Closed issues**: 10424 · **Open issues**: 505 · **Commits**: 18355
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 61 | 15 | 17 | 15 | 103 |
-| last60d | 2026-10-25 | 3 | 120 | 27 | 57 | 27 | 183 |
-| 90d | 2026-09-25 | 9 | 190 | 32 | 109 | 36 | 285 |
-| last180d | 2026-06-27 | 12 | 412 | 56 | 259 | 78 | 606 |
-| 360d | 2025-12-29 | 21 | 740 | 84 | 498 | 151 | 1109 |
-| last720d | 2025-01-03 | 33 | 1208 | 97 | 931 | 200 | 1242 |
+| 30d | 2026-11-25 | 2 | 60 | 17 | 15 | 14 | 103 |
+| last60d | 2026-10-26 | 3 | 116 | 29 | 54 | 27 | 183 |
+| 90d | 2026-09-26 | 9 | 190 | 34 | 108 | 36 | 285 |
+| last180d | 2026-06-28 | 12 | 411 | 58 | 258 | 78 | 606 |
+| 360d | 2025-12-30 | 21 | 737 | 86 | 497 | 150 | 1109 |
+| last720d | 2025-01-04 | 33 | 1208 | 99 | 931 | 200 | 1240 |
 
 ## Release assets
 
@@ -71,15 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [conda-26.11.1.tar.gz](https://github.com/conda/conda/releases/download/26.11.1/conda-26.11.1.tar.gz) | 25.0 MiB | `native/unknown` |
 | [conda-26.11.1.tar.gz.sha256sum](https://github.com/conda/conda/releases/download/26.11.1/conda-26.11.1.tar.gz.sha256sum) | 65 B | `other` |
-
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/conda). **2** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Fedora rawhide | `26.9.4` | ⚠️ outdated |
-| Nix unstable | `26.9.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -90,4 +81,4 @@ Install metadata for conda lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:44:09Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:53:42Z._
