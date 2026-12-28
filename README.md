@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,567 · **Forks**: 2,278 · **Open issues**: 10,930 · **Contributors**: 486
+- **Stars**: 7,571 · **Forks**: 2,277 · **Open issues**: 10,932 · **Contributors**: 486
 
 ## Totals (cumulative)
 
-- **Releases**: 206 · **Merged PRs**: 4796 · **Open PRs**: 118 · **Closed issues**: 10424 · **Open issues**: 506 · **Commits**: 18355
+- **Releases**: 206 · **Merged PRs**: 4796 · **Open PRs**: 119 · **Closed issues**: 10426 · **Open issues**: 506 · **Commits**: 18355
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 60 | 20 | 14 | 15 | 82 |
-| last60d | 2026-10-28 | 3 | 106 | 32 | 52 | 26 | 163 |
-| 90d | 2026-09-28 | 9 | 183 | 37 | 103 | 36 | 253 |
-| last180d | 2026-06-30 | 12 | 401 | 61 | 252 | 78 | 587 |
-| 360d | 2026-01-01 | 21 | 736 | 89 | 496 | 151 | 1103 |
-| last720d | 2025-01-06 | 33 | 1206 | 102 | 930 | 201 | 1240 |
+| 30d | 2026-11-28 | 2 | 60 | 21 | 14 | 17 | 82 |
+| last60d | 2026-10-29 | 3 | 105 | 33 | 52 | 28 | 163 |
+| 90d | 2026-09-29 | 9 | 177 | 38 | 97 | 38 | 253 |
+| last180d | 2026-07-01 | 12 | 395 | 61 | 245 | 80 | 587 |
+| 360d | 2026-01-02 | 21 | 735 | 90 | 496 | 153 | 1103 |
+| last720d | 2025-01-07 | 33 | 1204 | 103 | 928 | 202 | 1237 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for conda lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:25:50Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:44:14Z._
