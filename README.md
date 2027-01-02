@@ -14,12 +14,12 @@ x install conda
 
 ## Code insight
 
-Total: **2,687,758** lines of code across **875** files in the top 5 languages.
+Total: **2,687,789** lines of code across **875** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 2,552,205 | 0 | 0 | 196 |
-| Python | 119,999 | 7,354 | 21,374 | 473 |
+| Python | 120,030 | 7,355 | 21,384 | 473 |
 | ReStructuredText | 12,739 | 0 | 5,438 | 127 |
 | Yaml | 655 | 57 | 90 | 62 |
 | Batch | 447 | 108 | 72 | 17 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.11.1` (2026-12-22)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2027-01-01
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 7,569 · **Forks**: 2,282 · **Open issues**: 10,935 · **Contributors**: 486
+- **Stars**: 7,570 · **Forks**: 2,284 · **Open issues**: 10,935 · **Contributors**: 486
 
 ## Totals (cumulative)
 
-- **Releases**: 206 · **Merged PRs**: 4798 · **Open PRs**: 122 · **Closed issues**: 10427 · **Open issues**: 508 · **Commits**: 18357
+- **Releases**: 206 · **Merged PRs**: 4799 · **Open PRs**: 124 · **Closed issues**: 10428 · **Open issues**: 507 · **Commits**: 18358
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 49 | 23 | 12 | 15 | 84 |
-| last60d | 2026-11-02 | 3 | 99 | 35 | 51 | 29 | 165 |
-| 90d | 2026-10-03 | 6 | 168 | 41 | 95 | 38 | 255 |
-| last180d | 2026-07-05 | 12 | 389 | 64 | 241 | 82 | 589 |
-| 360d | 2026-01-06 | 21 | 736 | 93 | 493 | 154 | 1105 |
-| last720d | 2025-01-11 | 32 | 1204 | 106 | 924 | 203 | 1230 |
+| 30d | 2026-12-03 | 2 | 48 | 24 | 13 | 14 | 85 |
+| last60d | 2026-11-03 | 3 | 98 | 36 | 48 | 28 | 166 |
+| 90d | 2026-10-04 | 6 | 168 | 43 | 96 | 37 | 256 |
+| last180d | 2026-07-06 | 12 | 389 | 66 | 241 | 81 | 590 |
+| 360d | 2026-01-07 | 21 | 737 | 95 | 494 | 153 | 1106 |
+| last720d | 2025-01-12 | 32 | 1204 | 108 | 924 | 202 | 1231 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for conda lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:32:44Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:15:17Z._
